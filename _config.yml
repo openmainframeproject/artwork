@@ -8,36 +8,39 @@ header_logo: other/open-mainframe-project/horizontal/white/open-mainframe-projec
 github_repo: https://github.com/openmainframeproject/artwork
 theme_color_1: 2b7de1
 theme_color_2: 133e76
+ga_tracking_id: 359859504
+
 # categories of logos, for grouping on main logo page. Must match level: in front matter of each logoset README.md file
 logo_categories:
   - Projects
   - Working Groups
   - Badges
-  - Other Logos
-ga_tracking_id: 359859504
+  - Other Artwork
+  - Archived
 
+# maps each directory to a category and level by default so you don't need to specific this in each one; can be overriden however in each directory's README.md file frontmatter
 defaults:
   - scope:
-      path: "other"     # directory (relative to site root)
-      type: "pages"    # usually "pages"
+      path: "other"
+      type: "pages"
     values:
       layout: "logos"
       level: "Other Artwork"
   - scope:
-      path: "projects"     # directory (relative to site root)
-      type: "pages"    # usually "pages"
+      path: "projects"
+      type: "pages"
     values:
       layout: "logos"
       level: "Projects"
   - scope:
-      path: "working-groups"     # directory (relative to site root)
-      type: "pages"    # usually "pages"
+      path: "working-groups"
+      type: "pages"
     values:
       layout: "logos"
       level: "Working Groups"
   - scope:
-      path: "badges"     # directory (relative to site root)
-      type: "pages"    # usually "pages"
+      path: "badges"
+      type: "pages"
     values:
       layout: "logos"
       level: "Badges"
@@ -52,3 +55,4 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - lfess-artwork
+  - scripts
