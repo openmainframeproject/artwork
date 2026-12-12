@@ -1,13 +1,14 @@
-title: Open Mainframe Project Artwork
-description: >-
-  Logos and artwork for the Open Mainframe Project (OMP) and it's hosted projects
-
 # Settings
+project_name: Open Mainframe Project
 primary_logo: other/open-mainframe-project/horizontal/color/open-mainframe-project-horizontal-color.svg
 header_logo: other/open-mainframe-project/horizontal/white/open-mainframe-project-horizontal-white.svg
 github_repo: https://github.com/openmainframeproject/artwork
-theme_color_1: 2b7de1
+theme_color_1: 2a7de1
 theme_color_2: 133e76
+contact_email: support@openmainframeproject.org
+font_stylesheet: https://fonts.googleapis.com/css?family=Montserrat:700,400&display=swap&ver=7.1.5
+font_heading: 'Montserrat'
+font_body: 'Montserrat'
 ga_tracking_id: 359859504
 
 # categories of logos, for grouping on main logo page. Must match level: in front matter of each logoset README.md file
@@ -49,10 +50,13 @@ defaults:
 readme_index:
   with_frontmatter: true
 theme: artwork-template
+sass:
+  style: compressed
 exclude:
-  - vendor
-  - node_modules
   - Gemfile
   - Gemfile.lock
-  - lfess-artwork
-  - scripts
+  - scripts/
+  - .githooks/
+  - .pre-commit-config.yaml
+  - .rubocop.yml
+  - vendor/
