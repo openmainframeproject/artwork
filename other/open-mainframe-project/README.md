@@ -1,15 +1,15 @@
 ---
-description: Artwork for the Open Mainframe Project 
+description: Artwork for the Open Mainframe Project
 title: Open Mainframe Project Logos
 level: Other Logos
 featured_image: horizontal/color/open-mainframe-project-horizontal-color.svg
 layout: logos
-order: 1 
+order: 1
 ---
 
 ## Presentation Template
 
-[Presentation Template](open-mainframe-project-presentation-template.pptx) 
+[Presentation Template](open-mainframe-project-presentation-template.pptx)
 
 ## Sticker Templates
 

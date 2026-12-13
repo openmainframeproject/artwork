@@ -1,8 +1,8 @@
 ---
-description: Artwork for the Zowe Conformant Support Provider Program 
+description: Artwork for the Zowe Conformant Support Provider Program
 title: Zowe Conformant Support Provider Logos
 level: Other Logos
-featured_image: zowev1/general/color/zowe-conformant-support-provider-zowev1-general-color.svg 
+featured_image: zowev1/general/color/zowe-conformant-support-provider-zowev1-general-color.svg
 ---
 
 # Zowe Conformant Support Provider Logos

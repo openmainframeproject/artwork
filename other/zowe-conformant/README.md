@@ -1,8 +1,8 @@
 ---
-description: Artwork for the Zowe Conformance Program 
+description: Artwork for the Zowe Conformance Program
 title: Zowe Conformant Provider Logos
 level: Other Logos
-featured_image: zowev1/general/color/zowe-conformant-zowev1-general-color.svg 
+featured_image: zowev1/general/color/zowe-conformant-zowev1-general-color.svg
 ---
 
 # Zowe Conformant Logos
@@ -542,4 +542,3 @@ The Zowe Conformant marks are only available for use with <a href="https://www.o
     </tr>
     </tbody>
 </table>
-
