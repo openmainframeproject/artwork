@@ -1,7 +1,4 @@
 ---
-description: Artwork for Mainframe Connect project
-title: Mainframe Connect
-level: Other Logos
+project: Mainframe Connect
 featured_image: horizontal/color/mainframe-connect-horizontal-color.svg
-layout: logos
 ---

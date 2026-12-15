@@ -1,7 +1,4 @@
 ---
-description: Artwork for the Mentorship Program project
-title: Mentorship Program
-level: Other Logos
+project: Mentorship Program
 featured_image: horizontal/color/mentorship-horizontal-color.svg
-layout: logos
 ---

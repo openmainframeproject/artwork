@@ -1,7 +1,4 @@
 ---
-description: Artwork for 10th Anniversary
-title: 10 Years Logo
-level: Other Logos
+project: 10 Years
 featured_image: horizontal/color/10-years-horizontal-color.svg
-layout: logos
 ---

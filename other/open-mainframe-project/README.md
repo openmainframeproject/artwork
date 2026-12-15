@@ -1,9 +1,6 @@
 ---
-description: Artwork for the Open Mainframe Project
-title: Open Mainframe Project Logos
-level: Other Logos
+title: Open Mainframe Project
 featured_image: horizontal/color/open-mainframe-project-horizontal-color.svg
-layout: logos
 order: 1
 ---
 

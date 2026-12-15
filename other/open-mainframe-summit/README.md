@@ -1,7 +1,5 @@
 ---
-description: Artwork for Open Mainframe Summit
-title: Open Mainframe Summit Logos
-level: Other Logos
+project: Open Mainframe Summit
 featured_image: horizontal/color/open-mainframe-summit-horizontal-color.svg
 layout: logos
 ---
